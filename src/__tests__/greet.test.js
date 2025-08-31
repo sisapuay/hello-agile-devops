@@ -3,4 +3,3 @@ test('returns expected greeting', () => {
     expect(greet('GRC')).toBe('Hello, GRC! Welcome to Agile DevOps v2.');
 });
 
-//comment
